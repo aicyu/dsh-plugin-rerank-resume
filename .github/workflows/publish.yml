@@ -1,4 +1,4 @@
-name: publish
+name: dsh-plugin-rerank-resume
 on:
   push:
     tags: ["v*"]
