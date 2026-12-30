@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@dsh-local/dsh-rerank-resume',
+  id: '@aicyu/dsh-plugin-rerank-resume',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

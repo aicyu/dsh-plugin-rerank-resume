@@ -1,9 +1,21 @@
 {
-  "name": "@dsh-local/dsh-rerank-resume",
+  "name": "@aicyu/dsh-plugin-rerank-resume",
   "version": "1.3.0",
-  "private": true,
   "type": "module",
   "description": "Resumes and accelerates HTTP(S) downloads from DSH tasks through download_accelerated, while preserving the original rerank_resume tool for BAAI/bge-reranker-base.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aicyu/dsh-plugin-rerank-resume.git"
+  },
+  "homepage": "https://github.com/aicyu/dsh-plugin-rerank-resume#readme",
+  "bugs": {
+    "url": "https://github.com/aicyu/dsh-plugin-rerank-resume/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
