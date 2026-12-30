@@ -1,0 +1,15 @@
+# npm dependencies and local release builds
+node_modules/
+dist/
+
+# local test and runtime data
+.test-data/
+.node-test-data/
+.scratch/
+__pycache__/
+*.py[cod]
+
+# logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db

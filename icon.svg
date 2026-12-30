@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Resumable download">
+  <path d="M18 4v15" fill="none" stroke="#226b8f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12 14l6 6 6-6" fill="none" stroke="#226b8f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="6" y="24" width="24" height="3" rx="1.5" fill="#226b8f"/>
+  <rect x="9" y="29" width="7" height="3" rx="1.5" fill="#43a39a"/>
+  <rect x="18" y="29" width="9" height="3" rx="1.5" fill="#43a39a"/>
+</svg>

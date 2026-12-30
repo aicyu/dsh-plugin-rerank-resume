@@ -1,0 +1,4 @@
+- insert:
+    - id: rerank-resume
+      name: '@dsh-local/dsh-rerank-resume'
+      config: {}

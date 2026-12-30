@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download resume & acceleration",
+    "description": "Registers download_accelerated and rerank_resume and shows live download progress in the Web composer dock. Click the progress pill for live speed, chunks, connections, and other details. download_accelerated gives DSH tasks HTTP(S) multi-connection Range downloads, chunk-level resume, retries, optional SHA-256 verification, and built-in routing guidance. rerank_resume still handles kb-rag's BAAI/bge-reranker-base cache. Generic acceleration is model-invoked, not a transparent OS or network proxy."
+  }
+}

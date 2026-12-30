@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "重排模型续传与通用下载加速",
+    "description": "注册 download_accelerated 与 rerank_resume 两个工具，并在 Web 输入框底栏显示实时下载进度；点击进度胶囊可查看实时速度、分块与并发等详情。download_accelerated 为 DSH 任务提供 HTTP(S) Range 多连接下载、分块断点续传、自动重试和可选 SHA-256 校验，并内置任务路由规则；rerank_resume 继续专门负责本地 kb-rag 的 BAAI/bge-reranker-base 权重缓存。通用加速针对模型发起的下载，不是系统或网络层透明代理。"
+  }
+}
